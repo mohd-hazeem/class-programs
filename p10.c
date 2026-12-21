@@ -7,4 +7,3 @@ scanf("%d%d",&a,&b);
 sum=a+b;
 printf("the sum is %d",sum);
 }
-
